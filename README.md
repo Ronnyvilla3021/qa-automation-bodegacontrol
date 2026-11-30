@@ -57,3 +57,10 @@ npx cypress open
 ## Autor
 
 Ronny Villa
+
+## Documentación de QA
+
+- [Casos de prueba](docs/casos-de-prueba.md): 10 casos con pasos, resultado esperado y resultado real.
+- [Reportes de bug](docs/reportes-de-bug.md): BUG-01 (crítico, creación de administrador sin autenticación) y BUG-02 (bajo, PATCH de cliente exige el nombre).
+- [Tipos de pruebas y pirámide de automatización](docs/tipos-de-pruebas.md)
+- Evidencias de los bugs en `docs/evidencias/` y reporte HTML de Newman en `docs/reportes/`.
