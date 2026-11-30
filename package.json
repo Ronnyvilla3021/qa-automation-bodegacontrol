@@ -9,7 +9,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "test:appium": "node appium/calculadora.test.mjs",
-    "test:cypress": "cypress run"
+    "test:cypress": "cypress run",
+    "test:appium:movil": "node appium/bodegacontrol-movil.test.mjs"
   },
   "keywords": [],
   "author": "",

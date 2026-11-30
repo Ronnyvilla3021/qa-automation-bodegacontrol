@@ -5,3 +5,6 @@ postman/*.local.json
 cypress/videos/
 cypress/screenshots/
 cypress/downloads/
+appium/_ui.xml
+appium/credenciales.movil.json
+appium/credenciales.movil.json

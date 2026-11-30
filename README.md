@@ -82,3 +82,21 @@ Ronny Villa
 3. En otra terminal: `npm run test:appium`
 
 Requisitos: JDK 17, Android SDK Platform-Tools (`ANDROID_HOME`) y el driver instalado con `appium driver install uiautomator2`.
+
+### App móvil BodegaControl (Appium)
+
+Pruebas sobre la app Flutter "App de repartidor" instalada en un celular Android real, conectada al backend desplegado.
+
+| ID | Qué verifica |
+|----|--------------|
+| CP-M04 | Muestra la pantalla de login con sus campos y el botón "Ingresar" |
+| CP-M05 | Con los campos vacíos muestra los mensajes de validación |
+| CP-M06 | Con credenciales inválidas muestra "Credenciales inválidas" y permanece en el login |
+| CP-M07 | Con un repartidor válido entra a "Mis Entregas" |
+| CP-M08 | Cierra sesión y vuelve al login |
+
+- Archivo: `appium/bodegacontrol-movil.test.mjs`
+- Ejecutar: `npm run test:appium:movil`
+- Credenciales: copiar `appium/credenciales.movil.example.json` a `appium/credenciales.movil.json` y completar un usuario REPARTIDOR (este archivo no se sube al repositorio).
+- Evidencia: capturas `docs/evidencia/movil-*.png`.
+- Flutter no expone ids de recurso, por eso los selectores usan `accessibility id` (`~Ingresar`), la posición de los campos de texto y XPath por texto.
