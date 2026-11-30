@@ -40,18 +40,23 @@ describe("Inventario - interfaz", () => {
   });
 
   it("CP-W18 la tabla muestra los productos de la API (cy.intercept con datos simulados)", () => {
-    cy.intercept("GET", "**/productos*", [
+    // URL completa del backend: evita interceptar el archivo src/api/productos.ts de Vite
+    cy.intercept("GET", Cypress.expose("apiUrl") + "/productos", [
       {
         id: 999,
         codigo: "SIM-001",
         nombre: "Producto Simulado",
-        precio: 100,
+        precio: "100",
         stock: 5,
-        categoria: { id: 1, nombre: "Simulada" },
+        vencimiento: null,
+        categoriaId: 1,
+        categoria: { id: 1, nombre: "Categoria Simulada" },
       },
     ]).as("listaSimulada");
+
     cy.visit("/inventario");
     cy.wait("@listaSimulada");
     cy.contains("td", "Producto Simulado").should("be.visible");
+    cy.contains("td", "SIM-001").should("be.visible");
   });
 });
