@@ -2,3 +2,6 @@ node_modules/
 cypress.env.json
 postman/*.local.json
 .env
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
