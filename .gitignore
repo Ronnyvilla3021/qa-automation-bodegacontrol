@@ -1,0 +1,4 @@
+﻿node_modules/
+ypress.env.json
+postman/*.local.json
+.env
