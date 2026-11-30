@@ -7,13 +7,16 @@
     "doc": "docs"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:appium": "node appium/calculadora.test.mjs",
+    "test:cypress": "cypress run"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "cypress": "^16.4.0"
+    "cypress": "^16.4.0",
+    "webdriverio": "^10.1.0"
   }
 }

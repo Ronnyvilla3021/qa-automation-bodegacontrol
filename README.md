@@ -64,3 +64,21 @@ Ronny Villa
 - [Reportes de bug](docs/reportes-de-bug.md): BUG-01 (crítico, creación de administrador sin autenticación) y BUG-02 (bajo, PATCH de cliente exige el nombre).
 - [Tipos de pruebas y pirámide de automatización](docs/tipos-de-pruebas.md)
 - Evidencias de los bugs en `docs/evidencias/` y reporte HTML de Newman en `docs/reportes/`.
+
+## Pruebas móviles (Appium)
+
+| Herramienta | Dispositivo | Cobertura |
+|-------------|-------------|-----------|
+| Appium 4 + UiAutomator2 + WebdriverIO | Celular Android real (Samsung SM-A546E, Android 16) | 3 pruebas sobre la app Calculadora: multiplicación, división y suma |
+
+- Archivo: `appium/calculadora.test.mjs`
+- Selectores: `accessibility id` para los dígitos (`~7`) e `id` de recurso para los operadores (`calc_keypad_btn_mul`).
+- Captura de la corrida: `docs/evidencia/calculadora-appium.png`
+
+### Cómo ejecutar
+
+1. Conectar el celular por USB con la Depuración USB activada y comprobar que `adb devices` lo lista como `device`.
+2. Iniciar el servidor: `appium`
+3. En otra terminal: `npm run test:appium`
+
+Requisitos: JDK 17, Android SDK Platform-Tools (`ANDROID_HOME`) y el driver instalado con `appium driver install uiautomator2`.
