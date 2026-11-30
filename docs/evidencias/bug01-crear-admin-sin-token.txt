@@ -1,0 +1,11 @@
+HTTP/1.1 201 Created
+X-Powered-By: Express
+Vary: Origin
+Content-Type: application/json; charset=utf-8
+Content-Length: 130
+ETag: W/"82-iRi3vTay3Ed5grBS5wOYSn4MI3w"
+Date: Mon, 30 Nov 2026 06:50:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":1,"nombre":"Admin QA","email":"admin.qa@test.com","rol":"ADMINISTRADOR","activo":true,"creadoEn":"2026-11-30T06:50:28.020Z"}
